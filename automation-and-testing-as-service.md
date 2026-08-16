@@ -22,6 +22,7 @@ Also:
 
 ## Web test automation and testing
 
+* [Agent QA](https://github.com/vostride/agent-qa) - Source-available QA agent for natural-language web and mobile tests, with persistent test memory, a CLI, and an MCP server.
 * [SauceLabs](https://saucelabs.com/) - Provides the world's largest automation cloud for testing web and native/hybrid mobile applications. Founded by the original creator of Selenium, Sauce Labs helps companies accelerate software development cycles, improve application quality and deploy with confidence across 450+ browser / OS platforms, including Windows, Linux, iOS, Android & Mac OS X.
 * [Browserstack](http://www.browserstack.com/) - Online tool which allows users to test their website from different browsers. The list of supported browsers includes Google Chrome, Internet Explorer, Opera and Safari. This even includes different browser versions as well including the beta versions as well. With Browserstack, you can test every aspect of your website like flash, CSS, Java and more.
 * [AppliTools](https://applitools.com/) Automating visual software testing
